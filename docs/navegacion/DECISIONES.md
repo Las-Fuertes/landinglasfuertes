@@ -376,3 +376,28 @@ está apagado (`MENU_ACTIVO = false`), pero ofreciendo ÚNICAMENTE el cambio de 
   ahora acompaña toda la página, salvo drawer y mapa.
 
 Capturas en el scratchpad de la sesión (`a/menu-390.png`, `a/menu-1280.png`).
+
+## D8. Menú horizontal según Figma `1402:225` (Johan, 2026-12-15)
+
+**Pedido.** Rehacer el menú con el diseño del componente `Component 1` (cerrado y abierto), con el
+color crema.
+
+**Qué se hizo** (`components/layout/menu-hamburguesa.tsx`, `components/sumate/sumate-flotante.tsx`).
+
+- **Cerrado:** círculo `papel-tostado` (#FBE6C9) con la hamburguesa y, a su derecha, "Súmate" en
+  negro, siempre visible tras la intro (como antes). **Abierto:** una píldora `papel` (#FFF5E8)
+  horizontal con X, **Inicio**, **Idioma** y **Súmate**. "Súmate" es el mismo botón en los dos
+  estados: no hay dos.
+- **Inicio** sube de golpe a `scrollY 0` y deja el foco en `main` (en Términos lleva a `/`).
+  **Idioma** abre debajo, centrada, la lista ES, EN y FR de siempre (enlaces con `hreflang`).
+  **Súmate** abre el drawer como antes (el foco pasa antes al botón del menú).
+- **Animación:** la fila no se monta aparte. El fondo crema entra por opacidad y escala detrás de
+  la fila; Inicio e Idioma crecen en ancho (0 a auto, 0,4 s con la curva del sitio) empujando a
+  "Súmate"; el círculo no se mueve; el ícono rota y cambia entre hamburguesa y X (0,15 s). La
+  lista de idiomas entra con fade, 8 px y escala. Con `prefers-reduced-motion` todo es instantáneo.
+- **Íconos:** `Menu` y `X` de lucide (se probaron antes que los de Figma, que son imágenes).
+- **Accesibilidad:** Escape cierra primero el idioma y luego el menú; clic fuera y sacar el foco
+  cierran. Entradas de 44 px de alto; "Súmate" mide 36 y su zona de pulsación llega a 44.
+- Trampa: el fondo crema es `absolute` y pinta por encima de los hijos sin posición; va con
+  `-z-10` dentro de un contenedor `isolate`, o "Inicio" queda tapado.
+- Clave nueva `nav.idioma` (Idioma, Language, Langue).

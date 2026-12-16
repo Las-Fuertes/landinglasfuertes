@@ -10,7 +10,7 @@ export default function NotFound() {
   return (
     <>
       <Head>
-        <title>{`${t('notFound.title')} · Las Fuertes`}</title>
+        <title>{`${t('notFound.title')} · Fundación Las Fuertes`}</title>
         <meta name="robots" content="noindex" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
       </Head>

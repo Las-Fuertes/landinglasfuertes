@@ -1,17 +1,13 @@
 'use client';
 
-import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { type CSSProperties, type RefObject, useEffect, useRef } from 'react';
 import { PageGrid } from '../layout/page-grid';
-import { useParallax } from '../layout/use-parallax';
 import { useTranslation } from '../../hooks/useTranslation';
 import { renderTextWithBold } from '../../lib/render-text-with-bold';
 import { useSumateDrawer } from '../sumate';
 import { TituloCinta } from './titulo-cinta';
 import styles from './donations.module.css';
-
-const PageGridMovil = motion.create(PageGrid);
 
 /**
  * Vida en reposo de Donaciones (docs/donaciones/DECISIONES.md, D3): el barco se mece, sus ondas
@@ -110,13 +106,6 @@ export default function DonationsSection() {
   const sumate = useSumateDrawer();
   const ref = useRef<HTMLElement>(null);
   useReposoTripulantes(ref);
-  // Parallax de entrada (docs/emi/DECISIONES.md, D8): la sección sube por encima de EMI y su
-  // contenido llega un poco rezagado, de 0,08 del alto de la ventana a 0 al llegar arriba.
-  const contenido = useParallax(ref, ['start end', 'start start'], {
-    desde: 0.08,
-    hasta: 0,
-    movil: { desde: 0.05, hasta: 0 },
-  });
 
   return (
     <section
@@ -126,7 +115,7 @@ export default function DonationsSection() {
       className="relative isolate z-20 flex min-h-pantalla flex-col overflow-hidden bg-blue-suave"
       aria-labelledby="donations-title"
     >
-      <PageGridMovil className={styles.contenido} style={contenido}>
+      <PageGrid className={styles.contenido}>
         <div className="relative col-span-4 md:col-span-12">
           <div className={styles.columna}>
             <div className="relative">
@@ -156,7 +145,7 @@ export default function DonationsSection() {
 
           <Barco variante="desktop" className={`${styles.barcoDesktop} hidden md:block`} />
         </div>
-      </PageGridMovil>
+      </PageGrid>
 
       {/* Olas azul claro al pie, a sangre, una capa por vector (ver OLAS_*). */}
       <div className={`${styles.olasMobile} pointer-events-none md:hidden`} aria-hidden>

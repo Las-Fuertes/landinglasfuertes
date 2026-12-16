@@ -114,12 +114,12 @@ function useVisible(drawerAbierto: boolean) {
 }
 
 /**
- * Navegación flotante (Figma `1402:225`; docs/navegacion/DECISIONES.md, D1 y D7). Arriba a la
- * izquierda: el botón del menú hamburguesa (solo cambio de idioma, `menu-hamburguesa.tsx`) y, a
- * su derecha, el CTA "Súmate". El menú se ve desde la intro; el CTA aparece solo después de ella.
- * Ambos se retiran con el drawer abierto y sobre las secciones con `data-oculta-flotante`, y se
- * ocultan con opacidad sin desmontarse (quedan `inert`), para que el foco pueda volver al botón
- * al cerrar el drawer.
+ * Navegación flotante (Figma `1402:225`; docs/navegacion/DECISIONES.md, D1, D7 y D8). Arriba a la
+ * izquierda: el menú hamburguesa y, a su derecha, el botón "Súmate" (`menu-hamburguesa.tsx`).
+ * Abierto, el menú es una sola píldora horizontal con Inicio, Idioma y Súmate. El menú se ve desde
+ * la intro; "Súmate" aparece solo después de ella. Ambos se retiran con el drawer abierto y sobre
+ * las secciones con `data-oculta-flotante`, y se ocultan con opacidad sin desmontarse (quedan
+ * `inert`), para que el foco pueda volver al botón al cerrar el drawer.
  */
 export default function SumateFlotante() {
   const { t } = useTranslation();
@@ -127,34 +127,18 @@ export default function SumateFlotante() {
   const { menu, cta } = useVisible(drawerAbierto);
 
   return (
-    <div className="fixed left-page-margin top-4 z-[80] flex items-center gap-s">
-      <MenuHamburguesa visible={menu} />
-      <nav
-        aria-label={t('nav.etiqueta')}
-        aria-hidden={!cta || undefined}
-        inert={!cta}
-        data-nav-flotante=""
-        data-visible={cta ? '' : undefined}
-        className={`transition duration-300 ${
-          cta ? 'translate-y-0 opacity-100' : 'pointer-events-none -translate-y-3 opacity-0'
-        }`}
-      >
-        {/* Píldora blanca translúcida con borde fino y sombra, y dentro un chip azul en
-            mayúsculas extrabold (blanco sobre `blue` pasa AA de sobra). Toda la píldora es el
-            botón. Mide lo mismo de alto que el botón del menú. */}
-        <button
-          type="button"
-          aria-haspopup="dialog"
-          aria-label={t('sumate.drawer.flotanteAria')}
-          onClick={() => abrirDrawer('flotante')}
-          data-sumate-flotante=""
-          className="group flex h-12 items-center rounded-full border border-black/10 bg-white/95 p-1 shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-blue focus-visible:ring-offset-2"
-        >
-          <span className="flex h-full items-center whitespace-nowrap rounded-full bg-blue px-m text-[0.85rem] font-extrabold uppercase text-white transition-colors group-hover:bg-blue-300">
-            {t('nav.sumate')}
-          </span>
-        </button>
-      </nav>
+    <div
+      data-nav-flotante=""
+      data-visible={cta ? '' : undefined}
+      className="fixed left-page-margin top-4 z-[80]"
+    >
+      <MenuHamburguesa
+        visible={menu}
+        sumateVisible={cta}
+        alSumar={() => abrirDrawer('flotante')}
+        sumateAria={t('sumate.drawer.flotanteAria')}
+        sumateTexto={t('nav.sumate')}
+      />
     </div>
   );
 }

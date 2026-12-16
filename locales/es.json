@@ -3,7 +3,7 @@
     "title": "Fundación Las Fuertes | Educación Menstrual Integral en Colombia",
     "description": "Conoce la Fundación Las Fuertes. Llevamos Educación Menstrual Integral y herramientas de cambio a niñas y adolescentes en Colombia. ¡Súmate!",
     "h1": "Fundación Las Fuertes: educación menstrual integral",
-    "ogImageAlt": "Las Fuertes: educación menstrual integral en Isla Fuerte, Colombia"
+    "ogImageAlt": "Fundación Las Fuertes: educación menstrual integral en Isla Fuerte, Colombia"
   },
   "notFound": {
     "title": "Página no encontrada",
@@ -72,6 +72,7 @@
   },
   "welcome": {
     "titleLine1": "Bienvenidx a",
+    "titleLine2Head": "Fundación",
     "titleLine2": "Las Fuertes",
     "subtitle": "de Isla Fuerte, Colombia",
     "body": "Un espacio donde la **educación menstrual integral** se convierte en una herramienta de transformación, aquí acompañamos a niñas y adolescentes a conocer, comprender y **vivir su ciclo con libertad y confianza.**"
@@ -204,7 +205,7 @@
       "item3": "Útiles escolares, cuadernos y material de arte",
       "item4": "Libros infantiles y juveniles en español",
       "cta": "Quiero donar en especie",
-      "whatsappMessage": "Hola, quiero donar en especie a Las Fuertes."
+      "whatsappMessage": "Hola, quiero donar en especie a la Fundación Las Fuertes."
     },
     "llegue": {
       "title": "El Llegue-Llegue: compra con propósito",
@@ -223,7 +224,7 @@
       "role4": "Preparación de materiales educativos",
       "commitment": "Flexible: tú defines cuánto tiempo puedes dar.",
       "cta": "Quiero ser voluntaria/o",
-      "whatsappMessage": "Hola, quiero ser voluntaria/o remota/o de Las Fuertes.",
+      "whatsappMessage": "Hola, quiero ser voluntaria/o remota/o de la Fundación Las Fuertes.",
       "badge": "100% remoto"
     },
     "difunde": {
@@ -282,7 +283,7 @@
     "back": "Volver al inicio",
     "share": "Síguenos en Instagram",
     "shareCta": "Cuéntale a tus amigos",
-    "shareText": "Acabo de apoyar a Las Fuertes, una fundación que acompaña a niñas de Isla Fuerte con Educación Menstrual Integral. Súmate tú también:",
+    "shareText": "Acabo de apoyar a la Fundación Las Fuertes, que acompaña a niñas de Isla Fuerte con Educación Menstrual Integral. Súmate tú también:",
     "copied": "¡Enlace copiado!",
     "acentoExito": "Gracias desde Isla Fuerte",
     "acentoEspera": "Un momento, ya casi",
@@ -308,20 +309,21 @@
     "cerrar": "Cerrar menú",
     "inicio": "Inicio",
     "volverArriba": "Volver arriba",
-    "sumate": "Súmate"
+    "sumate": "Súmate",
+    "idioma": "Idioma"
   },
   "terminos": {
-    "metaTitulo": "Términos y condiciones · Las Fuertes",
+    "metaTitulo": "Términos y condiciones · Fundación Las Fuertes",
     "metaDescripcion": "Cómo cuidamos las fotos de nuestras niñas, qué guarda el sitio en tu navegador y cómo funcionan las donaciones a la Fundación Las Fuertes.",
     "titulo": "Términos y condiciones",
     "actualizado": "Última actualización: 1 de octubre de 2026",
     "intro": "Al navegar por este sitio aceptas estos términos. Los escribimos en claro y sin letra pequeña: si algo no se entiende, escríbenos.",
-    "logoAria": "Las Fuertes: volver al inicio",
+    "logoAria": "Fundación Las Fuertes: volver al inicio",
     "secciones": {
       "responsable": {
         "titulo": "Quiénes somos",
         "p1": "Este sitio es de la **Fundación Las Fuertes**, una organización de Isla Fuerte, Bolívar, Colombia, que acompaña a niñas y adolescentes con Educación Menstrual Integral (EMI).",
-        "p2": "NIT: 901.809.186-3. Representante legal: Karoll Adriana Lopez Lozano, cédula de ciudadanía 52.717.530.",
+        "p2": "NIT: 901.809.186-3. Representante legal: Karol Adriana Lopez Lozano. Nuestra oficina en Bogotá está en la Carrera 76a #131-21, Suba, Bogotá, Colombia.",
         "p3": "Puedes escribirnos al correo fundacionlasfuertes@gmail.com, por Instagram (@las.fuertes) o por LinkedIn (Fundación Las Fuertes)."
       },
       "menores": {

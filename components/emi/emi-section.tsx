@@ -1,12 +1,9 @@
 'use client';
 
-import { motion } from 'framer-motion';
 import { useRouter } from 'next/router';
-import { useRef } from 'react';
 
 import { PrinciplesSection } from '../principles';
 import { PageGrid } from '../layout/page-grid';
-import { useParallax } from '../layout/use-parallax';
 import { Resaltado } from '../layout/resaltado';
 import { FadeIn } from '../sumate/fade-in';
 import { useTranslation } from '../../hooks/useTranslation';
@@ -41,26 +38,17 @@ export default function EmiSection() {
   // clave de locale solo con la sigla, así que la elige el idioma de la ruta.
   const { locale } = useRouter();
   const sigla = locale === 'en' ? 'CME' : 'EMI';
-  // Parallax de salida (docs/emi/DECISIONES.md, D8): en la última pantalla de EMI, el contenido
-  // se queda atrás y Donaciones sube por encima.
-  const ref = useRef<HTMLElement>(null);
-  const contenido = useParallax(ref, ['end end', 'end start'], {
-    desde: 0,
-    hasta: 0.14,
-    movil: { desde: 0, hasta: 0.08 },
-  });
 
   return (
     // Aire de abajo (docs/emi/DECISIONES.md, D6 y D7): lo último visible (la pista "desliza" en mobile y
     // tablet, el abanico en desktop) queda a la misma distancia del final que el sello del
     // principio: 47 / 47 / 68 px de arriba contra 48 / 46 / 69 de abajo a 390 / 768 / 1280.
     <section
-      ref={ref}
       id="emi"
       className="relative z-10 w-full bg-cream pb-xxl pt-[3.25rem] lg:pt-[4.6875rem]"
       aria-labelledby="emi-title"
     >
-      <motion.div style={contenido}>
+      <>
         <PageGrid>
           <div className="col-span-4 flex flex-col items-center md:col-span-12">
             <FadeIn>
@@ -109,7 +97,7 @@ export default function EmiSection() {
 
         {/* Segunda mitad: el slider de principios (lo construye components/principles). */}
         <PrinciplesSection etiquetadoPor="principios" />
-      </motion.div>
+      </>
     </section>
   );
 }

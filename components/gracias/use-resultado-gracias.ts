@@ -31,7 +31,7 @@ export function useResultadoGracias() {
     const text = t('gracias.shareText');
     if (navigator.share) {
       try {
-        await navigator.share({ title: 'Las Fuertes', text, url });
+        await navigator.share({ title: 'Fundación Las Fuertes', text, url });
       } catch {
         // usuario canceló el share nativo: no hacer nada
       }
