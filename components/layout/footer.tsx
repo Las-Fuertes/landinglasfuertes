@@ -92,10 +92,10 @@ export default function Footer() {
         <div className="col-span-4 flex items-center gap-l md:flex-col md:gap-0 md:text-center">
           <Image
             src="/images/footer/logo.svg"
-            alt="Las Fuertes"
-            width={185}
-            height={92}
-            className="h-auto w-[7.5rem] shrink-0 md:w-[9.5rem] lg:w-[11.55rem]"
+            alt="Fundación Las Fuertes"
+            width={227}
+            height={65}
+            className="h-auto w-[9rem] shrink-0 md:w-[11.5rem] lg:w-[14.2rem]"
           />
           <p className="font-medium md:mt-s">{t('footer.tagline')}</p>
         </div>

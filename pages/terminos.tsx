@@ -74,10 +74,10 @@ export default function Terminos() {
                   <Image
                     src="/images/footer/logo.svg"
                     alt=""
-                    width={185}
-                    height={92}
+                    width={227}
+                    height={65}
                     priority
-                    className="h-auto w-[7.5rem] md:w-[9.5rem]"
+                    className="h-auto w-[9rem] md:w-[11.5rem]"
                   />
                 </Link>
                 <h1 className="mt-xl text-h1 font-bold leading-tight tracking-[-0.04em] md:text-[3.125rem]">

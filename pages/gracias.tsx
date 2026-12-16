@@ -24,7 +24,7 @@ export default function Gracias() {
     return (
       <>
         <Head>
-          <title>Las Fuertes</title>
+          <title>Fundación Las Fuertes</title>
           <meta name="robots" content="noindex" />
         </Head>
         <main className="min-h-dvh bg-beige" />
@@ -38,7 +38,7 @@ export default function Gracias() {
   return (
     <>
       <Head>
-        <title>{`${titulo} · Las Fuertes`}</title>
+        <title>{`${titulo} · Fundación Las Fuertes`}</title>
         <meta name="robots" content="noindex" />
       </Head>
       <GraciasVista pantalla={pantalla} orderId={orderId} onShare={share} copied={copied} />

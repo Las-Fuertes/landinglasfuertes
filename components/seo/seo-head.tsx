@@ -36,7 +36,7 @@ export function SeoHead({ title, description, ruta }: Props) {
       <link rel="alternate" hrefLang="x-default" href={urlDe(ruta, 'es')} />
 
       <meta property="og:type" content="website" />
-      <meta property="og:site_name" content="Las Fuertes" />
+      <meta property="og:site_name" content="Fundación Las Fuertes" />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={canonical} />

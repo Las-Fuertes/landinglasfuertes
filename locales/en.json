@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "Fundación Las Fuertes | Comprehensive Menstrual Education in Colombia",
-    "description": "Meet Fundación Las Fuertes. We bring Comprehensive Menstrual Education (CME) and tools for change to girls and teens in Colombia. Join us!",
-    "h1": "Fundación Las Fuertes: comprehensive menstrual education",
-    "ogImageAlt": "Las Fuertes: comprehensive menstrual education on Isla Fuerte, Colombia"
+    "title": "Las Fuertes Foundation | Comprehensive Menstrual Education in Colombia",
+    "description": "Meet Las Fuertes Foundation. We bring Comprehensive Menstrual Education (CME) and tools for change to girls and teens in Colombia. Join us!",
+    "h1": "Las Fuertes Foundation: comprehensive menstrual education",
+    "ogImageAlt": "Las Fuertes Foundation: comprehensive menstrual education on Isla Fuerte, Colombia"
   },
   "notFound": {
     "title": "Page not found",
@@ -72,7 +72,8 @@
   },
   "welcome": {
     "titleLine1": "Welcome to",
-    "titleLine2": "Las Fuertes",
+    "titleLine2Head": "",
+    "titleLine2": "Las Fuertes Foundation",
     "subtitle": "from Isla Fuerte, Colombia",
     "body": "A space where **comprehensive menstrual education** becomes a tool for transformation. Here, we walk alongside girls and adolescents as they learn to understand their cycles and **live them with freedom and confidence.**"
   },
@@ -193,7 +194,7 @@
       "item3": "School supplies, notebooks and art materials",
       "item4": "Children's and young adult books in Spanish",
       "cta": "I want to donate in kind",
-      "whatsappMessage": "Hi, I want to make an in-kind donation to Las Fuertes."
+      "whatsappMessage": "Hi, I want to make an in-kind donation to Las Fuertes Foundation."
     },
     "llegue": {
       "title": "The Llegue-Llegue: shopping with purpose",
@@ -212,7 +213,7 @@
       "role4": "Preparing educational materials",
       "commitment": "Flexible: you decide how much time you can give.",
       "cta": "I want to volunteer",
-      "whatsappMessage": "Hi, I want to be a remote volunteer for Las Fuertes.",
+      "whatsappMessage": "Hi, I want to be a remote volunteer for Las Fuertes Foundation.",
       "badge": "100% remote"
     },
     "difunde": {
@@ -282,7 +283,7 @@
     "suscripcionTitle": "Thank you for joining monthly!",
     "suscripcionText": "Your monthly contribution gives stability to Las Fuertes' programs and lets us plan ahead. Mercado Pago will email you the receipt for each charge, and you can manage or cancel your subscription from your Mercado Pago account at any time.",
     "shareCta": "Tell your friends",
-    "shareText": "I just supported Las Fuertes, a foundation providing Comprehensive Menstrual Education to girls on Isla Fuerte. Join in:",
+    "shareText": "I just supported Las Fuertes Foundation, a foundation providing Comprehensive Menstrual Education to girls on Isla Fuerte. Join in:",
     "copied": "Link copied!",
     "acentoExito": "Thank you from Isla Fuerte",
     "acentoEspera": "One moment, almost there",
@@ -300,7 +301,7 @@
     "transparenciaMenu": "Financial statements by year",
     "transparenciaAnio": "Financial statements {anio}",
     "nuevaPestana": "(opens in a new tab)",
-    "legal": "Fundación Las Fuertes · Isla Fuerte, Bolívar, Colombia"
+    "legal": "Las Fuertes Foundation · Isla Fuerte, Bolívar, Colombia"
   },
   "nav": {
     "etiqueta": "Navigation",
@@ -308,21 +309,22 @@
     "cerrar": "Close menu",
     "inicio": "Home",
     "volverArriba": "Back to top",
-    "sumate": "Join us"
+    "sumate": "Join us",
+    "idioma": "Language"
   },
   "terminos": {
-    "metaTitulo": "Terms and conditions · Las Fuertes",
-    "metaDescripcion": "How we protect the photos of our girls, what the site stores in your browser and how donations to Fundación Las Fuertes work.",
+    "metaTitulo": "Terms and conditions · Las Fuertes Foundation",
+    "metaDescripcion": "How we protect the photos of our girls, what the site stores in your browser and how donations to Las Fuertes Foundation work.",
     "titulo": "Terms and conditions",
     "actualizado": "Last updated: October 1, 2026",
     "intro": "By browsing this site you accept these terms. We wrote them plainly, with no fine print: if something is unclear, write to us.",
-    "logoAria": "Las Fuertes: back to home",
+    "logoAria": "Las Fuertes Foundation: back to home",
     "secciones": {
       "responsable": {
         "titulo": "Who we are",
-        "p1": "This site belongs to **Fundación Las Fuertes**, an organization from Isla Fuerte, Bolívar, Colombia, that supports girls and adolescents through Comprehensive Menstrual Education (CME).",
-        "p2": "Tax ID (NIT): 901.809.186-3. Legal representative: Karoll Adriana Lopez Lozano, Colombian citizenship ID (cédula) 52.717.530.",
-        "p3": "You can write to us at fundacionlasfuertes@gmail.com, on Instagram (@las.fuertes) or on LinkedIn (Fundación Las Fuertes)."
+        "p1": "This site belongs to **Las Fuertes Foundation**, an organization from Isla Fuerte, Bolívar, Colombia, that supports girls and adolescents through Comprehensive Menstrual Education (CME).",
+        "p2": "Tax ID (NIT): 901.809.186-3. Legal representative: Karol Adriana Lopez Lozano. Our office in Bogotá is at Carrera 76a #131-21, Suba, Bogotá, Colombia.",
+        "p3": "You can write to us at fundacionlasfuertes@gmail.com, on Instagram (@las.fuertes) or on LinkedIn (Las Fuertes Foundation)."
       },
       "menores": {
         "titulo": "Child protection and use of the photos",

@@ -142,7 +142,7 @@ export default function DonarDinero() {
     script.setAttribute('data-amount', amount);
     script.setAttribute('data-currency', 'COP');
     script.setAttribute('data-integrity-signature', signature);
-    script.setAttribute('data-description', 'Donación a Las Fuertes');
+    script.setAttribute('data-description', 'Donación a Fundación Las Fuertes');
     script.setAttribute('data-render-mode', 'embedded');
     // Al cerrar el pago, Bold redirige aquí añadiendo bold-order-id y bold-tx-status.
     // Bold exige https:// en redirection-url; en dev (http) se omite para no romper el botón.

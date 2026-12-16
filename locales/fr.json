@@ -3,7 +3,7 @@
     "title": "Fundación Las Fuertes | Éducation menstruelle intégrale en Colombie",
     "description": "Découvre la Fundación Las Fuertes. Nous apportons l'Éducation menstruelle intégrale (EMI) et des outils de changement aux filles et aux adolescentes en Colombie. Rejoins-nous !",
     "h1": "Fundación Las Fuertes : éducation menstruelle intégrale",
-    "ogImageAlt": "Las Fuertes : éducation menstruelle intégrale à Isla Fuerte, Colombie"
+    "ogImageAlt": "Fundación Las Fuertes : éducation menstruelle intégrale à Isla Fuerte, Colombie"
   },
   "notFound": {
     "title": "Page introuvable",
@@ -72,6 +72,7 @@
   },
   "welcome": {
     "titleLine1": "Bienvenue chez",
+    "titleLine2Head": "Fundación",
     "titleLine2": "Las Fuertes",
     "subtitle": "d'Isla Fuerte, Colombie",
     "body": "Un espace où l'**éducation menstruelle intégrale** devient un outil de transformation ; ici nous accompagnons les filles et les adolescentes pour qu'elles apprennent à connaître, comprendre et **vivre leur cycle avec liberté et confiance.**"
@@ -193,7 +194,7 @@
       "item3": "Fournitures scolaires, cahiers et matériel d'art",
       "item4": "Livres pour enfants et jeunes en espagnol",
       "cta": "Je veux donner en nature",
-      "whatsappMessage": "Bonjour, je veux faire un don en nature à Las Fuertes."
+      "whatsappMessage": "Bonjour, je veux faire un don en nature à la Fundación Las Fuertes."
     },
     "llegue": {
       "title": "Le Llegue-Llegue : acheter avec du sens",
@@ -212,7 +213,7 @@
       "role4": "Préparation de matériels éducatifs",
       "commitment": "Flexible : tu décides du temps que tu peux donner.",
       "cta": "Je veux être bénévole",
-      "whatsappMessage": "Bonjour, je veux être bénévole à distance pour Las Fuertes.",
+      "whatsappMessage": "Bonjour, je veux être bénévole à distance pour la Fundación Las Fuertes.",
       "badge": "100 % à distance"
     },
     "difunde": {
@@ -282,7 +283,7 @@
     "suscripcionTitle": "Merci de contribuer chaque mois !",
     "suscripcionText": "Ta contribution mensuelle donne de la stabilité aux programmes de Las Fuertes et nous permet de planifier l'avenir. Mercado Pago t'enverra le reçu de chaque prélèvement par e-mail, et tu peux gérer ou annuler ton abonnement depuis ton compte Mercado Pago à tout moment.",
     "shareCta": "Parles-en à tes amis",
-    "shareText": "Je viens de soutenir Las Fuertes, une fondation qui accompagne les filles d'Isla Fuerte avec l'Éducation Menstruelle Intégrale. Rejoins le mouvement :",
+    "shareText": "Je viens de soutenir la Fundación Las Fuertes, une fondation qui accompagne les filles d'Isla Fuerte avec l'Éducation Menstruelle Intégrale. Rejoins le mouvement :",
     "copied": "Lien copié !",
     "acentoExito": "Merci depuis Isla Fuerte",
     "acentoEspera": "Un instant, presque là",
@@ -308,20 +309,21 @@
     "cerrar": "Fermer le menu",
     "inicio": "Accueil",
     "volverArriba": "Retour en haut",
-    "sumate": "Rejoins-nous"
+    "sumate": "Rejoins-nous",
+    "idioma": "Langue"
   },
   "terminos": {
-    "metaTitulo": "Conditions générales · Las Fuertes",
+    "metaTitulo": "Conditions générales · Fundación Las Fuertes",
     "metaDescripcion": "Comment nous protégeons les photos de nos filles, ce que le site garde dans ton navigateur et comment fonctionnent les dons à la Fundación Las Fuertes.",
     "titulo": "Conditions générales",
     "actualizado": "Dernière mise à jour : 1er octobre 2026",
     "intro": "En naviguant sur ce site, tu acceptes ces conditions. Nous les avons écrites clairement, sans petits caractères : si quelque chose n’est pas clair, écris-nous.",
-    "logoAria": "Las Fuertes : retour à l’accueil",
+    "logoAria": "Fundación Las Fuertes : retour à l’accueil",
     "secciones": {
       "responsable": {
         "titulo": "Qui sommes-nous",
         "p1": "Ce site appartient à la **Fundación Las Fuertes**, une organisation d’Isla Fuerte, Bolívar, Colombie, qui accompagne les filles et les adolescentes avec l’Éducation Menstruelle Intégrale (EMI).",
-        "p2": "NIT : 901.809.186-3. Représentante légale : Karoll Adriana Lopez Lozano, carte d’identité colombienne (cédula) n° 52.717.530.",
+        "p2": "NIT : 901.809.186-3. Représentante légale : Karol Adriana Lopez Lozano. Notre bureau à Bogotá se trouve au Carrera 76a #131-21, Suba, Bogotá, Colombie.",
         "p3": "Tu peux nous écrire à fundacionlasfuertes@gmail.com, sur Instagram (@las.fuertes) ou sur LinkedIn (Fundación Las Fuertes)."
       },
       "menores": {
